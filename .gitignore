@@ -1,0 +1,8 @@
+﻿# Copyrighted AUTOSAR / OPEN Alliance specification PDFs - do NOT publish
+*.pdf
+R25-11/
+Open Alliance/
+\#recycle/
+.DS_Store
+__pycache__/
+*.pyc
